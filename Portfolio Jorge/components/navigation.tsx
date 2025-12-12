@@ -22,7 +22,7 @@ export function Navigation() {
       <Button
         variant="ghost"
         size="icon"
-        className="fixed top-4 left-4 z-50 lg:hidden"
+        className="fixed top-4 left-4 z-50 lg:hidden bg-blue-950 text-white hover:bg-blue-900"
         onClick={() => setIsOpen(!isOpen)}
       >
         {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -32,7 +32,7 @@ export function Navigation() {
       <nav
         className={`fixed top-0 left-0 h-full w-64 bg-gradient-to-b from-blue-950 via-blue-900 to-blue-950 border-r border-blue-800/50 z-40 transition-transform duration-300 ${
           isOpen ? "translate-x-0" : "-translate-x-full"
-        } lg:translate-x-0`}
+        } lg:translate-x-0 overflow-y-auto`}
       >
         <div className="flex flex-col h-full p-8">
           <div className="mb-12">

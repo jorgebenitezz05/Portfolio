@@ -8,15 +8,17 @@ import { Navigation } from "@/components/navigation"
 
 export default function Home() {
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen overflow-x-hidden">
       <Navigation />
-      <main className="lg:ml-64">
-        <Hero />
-        <About />
-        <Skills />
-        <Experience />
-        <Projects />
-        <Contact />
+      <main className="w-full lg:ml-64 px-4 sm:px-6 lg:px-8 xl:px-12">
+        <div className="w-full max-w-5xl lg:ml-12 xl:ml-20">
+          <Hero />
+          <About />
+          <Skills />
+          <Experience />
+          <Projects />
+          <Contact />
+        </div>
       </main>
     </div>
   )
