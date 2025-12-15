@@ -15,7 +15,8 @@ export function Hero() {
           Jorge Benítez Lladó
         </h1>
         <p className="text-xl sm:text-2xl md:text-3xl font-semibold mb-6 text-balance text-slate-300">
-          Desarrollador Backend Junior
+          Desarrollador Backend
+
         </p>
         <p className="text-base sm:text-lg md:text-xl max-w-2xl mx-auto text-balance px-2 mb-8 text-chart-3">
           Java · SQL · Hibernate · Git

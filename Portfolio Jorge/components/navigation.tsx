@@ -37,7 +37,7 @@ export function Navigation() {
         <div className="flex flex-col h-full p-8">
           <div className="mb-12">
             <h2 className="text-xl font-semibold mb-1 text-balance text-white">Jorge Benítez Lladó</h2>
-            <p className="text-sm text-blue-200">Desarrollador Backend Junior</p>
+            <p className="text-sm text-blue-200">Desarrollador Backend</p>
           </div>
 
           <div className="flex flex-col gap-2">
